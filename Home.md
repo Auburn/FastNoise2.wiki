@@ -15,7 +15,7 @@ Uses FastSIMD to compile classes with multiple SIMD types
 * Clang
 * GCC
 
-Check the releases for early versions of the Noise Tool
+Check the [releases](https://github.com/Auburns/FastNoise2/releases) for early versions of the Noise Tool
 
 # Documentation
 * [Compiling](https://github.com/Auburn/FastNoise2/wiki/Compiling-FastNoise)
