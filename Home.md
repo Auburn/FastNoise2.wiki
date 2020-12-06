@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to FastNoise, a WIP Successor to FastNoiseSIMD
+Welcome to FastNoise, a WIP Successor to [FastNoiseSIMD](https://github.com/Auburn/FastNoiseSIMD)
 
 FastNoise2 is a fully featured noise generation library which aims to meet all your coherent noise needs while being extremely fast
 
