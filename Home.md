@@ -12,6 +12,10 @@ ubuntu
 ```
 sudo apt-get install cmake
 ```
+or
+```
+sudo apt install cmake
+```
 
 and others...
 
@@ -24,9 +28,9 @@ cmake -H. -Bbuild
 
 (with the latest versions of cmake you can use `-S.` rather then `-H.`)
 
-after cmake completes, cd to the build directory and run make.
-
 ## Building FastNoise
+
+After cmake completes.
 
 ### Windows
 
