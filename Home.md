@@ -70,7 +70,7 @@ cmake - (install will be added soon)
 native - clang
 
 ```
-clang++ -0 main {yourcpp}.cpp -I{directory of FastNoise includes} -L{directory of FastNoise libs} -lFastNoise
+clang++ -o main {yourcpp}.cpp -I{directory of FastNoise includes} -L{directory of FastNoise libs} -lFastNoise
 ```
 
 You may need  the following depending on shared/static mode when compiling
