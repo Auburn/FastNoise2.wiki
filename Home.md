@@ -1,4 +1,22 @@
-Welcome to FastNoise's Documentation (it is a WIP)
+# Welcome
 
+Welcome to FastNoise, a WIP Successor to FastNoiseSIMD
+
+FastNoise2 is a fully featured noise generation library which aims to meet all your coherent noise needs while being extremely fast
+
+Uses FastSIMD to compile classes with multiple SIMD types
+
+## Supports:
+* 32/64 bit
+* Windows
+* Linux
+* MacOS
+* MSVC
+* Clang
+* GCC
+
+Check the releases for early versions of the Noise Tool
+
+# Documentation
 * [Compiling](https://github.com/Auburn/FastNoise2/wiki/Compiling-FastNoise)
 * [Getting Started](https://github.com/Auburn/FastNoise2/wiki/Getting-Started)
