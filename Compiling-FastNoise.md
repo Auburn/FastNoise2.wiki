@@ -2,6 +2,9 @@
 
 FastNoise2 use cmake for compilation, install cmake with your os support.
 
+Make sure you checkout submodules in git when downloading or you will get a missing CMakeLists.txt error in CMake.
+Don't download as a zip as this also won't include submodules.
+
 ## Install CMake
 
 ### Windows:
