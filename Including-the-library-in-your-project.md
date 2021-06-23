@@ -19,7 +19,7 @@ add_executable(your_project ${source})
 target_link_libraries(your_project PRIVATE FastNoise ...)
 ```
 
-If you are adding it to a lib it should be pretty much the same. The only differences are swapping the `add_executable` for `add_library` and if you are building a static lib you have to make sure the fast noise target is add as PUBLIC in `target_link_libraries` as shown below.
+If you are adding it to a lib it should be pretty much the same. The only differences are swapping the `add_executable` for `add_library` and if you are building a static lib you have to make sure the FastNoise target is added as PUBLIC in `target_link_libraries` as shown below.
 ```
 set(FASTNOISE2_NOISETOOL OFF CACHE BOOL "Build Noise Tool" FORCE) #don't need the graph tool
 add_subdirectory(deps/FastNoise2)
