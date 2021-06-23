@@ -6,13 +6,13 @@ If you are including FastNoise2 in your repo either by direct source copy or git
 In your `CMakeLists.txt` file you will need to include the sub directory where FastNoise2 is. The simplest way is to have a deps/dependencies directory where the source is located `deps/FastNoise2' is what I will assume here. 
 
 1. Open your `CMakeLists.txt`
-2. Set whatever FastNoise options you would like using `set(FASTNOISE_OPTION ON/OFF CACHE BOOL "Description of option" FORCE)
+2. Set whatever FastNoise options you would like using, i.e. `set(FASTNOISE_OPTION ON/OFF CACHE BOOL "Description of option" FORCE)`
 3. Add the sub directory with `add_subdirectory(deps/FastNoise2)`.
 4. Link the FastNoise target to your target using `target_link_libraries(your_project FastNoise)`
 
 For an executable it should look something like this
 ```
-set(FASTNOISE2_NOISETOOL OFF CACHE BOOL "Build Noise Tool" FORCE) #don't need the graph tool
+set(FASTNOISE2_NOISETOOL OFF CACHE BOOL "Build Noise Tool" FORCE) #example if don't need the graph tool
 add_subdirectory(deps/FastNoise2)
 ...
 add_executable(your_project ${source})
@@ -22,7 +22,7 @@ target_link_libraries(your_project PRIVATE FastNoise ...)
 
 If you are adding it to a lib it should be pretty much the same. The only differences are swapping the `add_executable` for `add_library` and if you are building a static lib you have to make sure the FastNoise target is added as PUBLIC in `target_link_libraries` as shown below.
 ```
-set(FASTNOISE2_NOISETOOL OFF CACHE BOOL "Build Noise Tool" FORCE) #don't need the graph tool
+set(FASTNOISE2_NOISETOOL OFF CACHE BOOL "Build Noise Tool" FORCE) #example if don't need the graph tool
 add_subdirectory(deps/FastNoise2)
 ...
 add_library(your_project ${source})
