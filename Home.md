@@ -20,3 +20,4 @@ Check the [releases](https://github.com/Auburns/FastNoise2/releases) for early v
 # Documentation
 * [Compiling](https://github.com/Auburn/FastNoise2/wiki/Compiling-FastNoise)
 * [Getting Started](https://github.com/Auburn/FastNoise2/wiki/Getting-Started)
+* [Including Lib](https://github.com/Auburn/FastNoise2/wiki/Including-the-library-in-your-project)
