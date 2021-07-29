@@ -32,7 +32,7 @@ target_link_libraries(your_project PUBLIC FastNoise ...)
 
 
 ### Installed
-If you have compiled and installed via CMake or downloaded the binaries from the website you can do the following. You will need to add the library location to the `CMAKE_PREFIX_PATH` in your `CMakeList.txt`
+If you have compiled and installed via CMake or downloaded the binaries from the [latest release](https://github.com/Auburn/FastNoise2/releases) you can do the following. You will need to add the library location to the `CMAKE_PREFIX_PATH` in your `CMakeList.txt`
 
 ```
 set(CMAKE_PREFIX_PATH lib_directory ${CMAKE_PREFIX_PATH})
