@@ -4,7 +4,7 @@ Download FastNoise2 source either by cloning the git repo or downloading the cod
 
 ## Install CMake
 
-FastNoise2 uses CMake for compilation, install CMake with your OS support
+FastNoise2 uses CMake for project setup, install CMake with your OS support
 
 ### Windows
 Download from https://cmake.org/download/ and install
