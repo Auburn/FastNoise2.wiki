@@ -1,17 +1,16 @@
-# Compiling:
+# Compiling
 
-FastNoise2 use cmake for compilation, install cmake with your os support.
-
-Make sure you checkout submodules in git when downloading or you will get a missing CMakeLists.txt error in CMake.
-Don't download as a zip as this also won't include submodules.
+Download FastNoise2 source either by cloning the git repo or downloading the code zip on GitHub
 
 ## Install CMake
 
-### Windows:
+FastNoise2 uses CMake for compilation, install CMake with your OS support
+
+### Windows
 Download from https://cmake.org/download/ and install
 
-### Linux:
-ubuntu
+### Linux
+Ubuntu
 ```
 sudo apt-get install cmake
 ```
@@ -19,25 +18,40 @@ or
 ```
 sudo apt install cmake
 ```
-
-and others...
+### MacOS
+```
+brew install cmake
+```
 
 ## Running CMake
 
-Once you have cmake cd to the FastNoise repo directory and run 
+Open a terminal/CMD in the root of the FastNoise2 source (where the "LICENSE" file is located)
+
+Run this command to create project files for FastNoise2 in the ./build directory
 ```
-cmake -H. -Bbuild
+cmake -S . -B build
 ```
 
-(with the latest versions of cmake you can use `-S.` rather then `-H.`)
+You can configure what parts of FastNoise2 are included in the project files using `-D`
+```
+cmake -S . -B build -D FASTNOISE2_NOISETOOL=OFF -D FASTNOISE2_TESTS=OFF -D BUILD_SHARED_LIBS=ON
+```
 
-## Building FastNoise
+`-D BUILD_SHARED_LIBS=ON` Will setup FastNoise2 to build as a shared library (dll) instead of static
 
-After cmake completes.
+## Building FastNoise2
+
+After CMake finishes creating the project files
 
 ### Windows
 
-You can either open the solution file in the _FastNoise repo_/build directory with Visual Studio and compile or run
+You can open the solution file in the ./build directory with Visual Studio and compile 
+
+The CMake method below is also an option on Windows
+
+### CMake Build
+
+Using the same terminal/CMD as above (from the root FastNoise2 code directory)
 
 ```
 cmake --build build --config {build type}
@@ -45,22 +59,7 @@ cmake --build build --config {build type}
 
 {build type} either `Debug` or `Release`.
 
-### Linux
-
-Either run make
-
-```
-cd build
-make
-```
-
-or with cmake 
-
-```
-cmake --build build --config {build type}
-```
-
-{build type} either `Debug` or `Release`.
+This will build all the configured project files into binaries (exe/dll)
 
 ## Include/Linking to project
 
