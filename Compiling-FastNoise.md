@@ -2,6 +2,8 @@
 
 Download FastNoise2 source either by cloning the git repo or downloading the code zip on GitHub
 
+(Precompiled binaries can be downloaded from [Releases](https://github.com/Auburn/FastNoise2/releases/latest) if you don't want to setup compiling yourself!)
+
 ## Install CMake
 
 FastNoise2 uses CMake for project setup, install CMake with your OS support
