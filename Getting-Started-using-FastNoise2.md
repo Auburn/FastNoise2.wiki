@@ -1,6 +1,4 @@
-## Getting Started
-
-There are 2 ways to use FastNoise 2, creating a node tree structure in code or importing a serialised node tree created using the NoiseTool.
+There are 2 ways to use FastNoise2, creating a node tree structure in code or importing a serialised node tree created using the NoiseTool.
 
 This is creating a Simplex Fractal FBm with 5 octaves from code:
 
