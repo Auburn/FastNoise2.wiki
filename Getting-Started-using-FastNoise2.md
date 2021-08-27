@@ -1,6 +1,8 @@
 There are 2 ways to use FastNoise2, creating a node tree structure in code or importing a serialised node tree created using the NoiseTool.
 
-This is creating a Simplex Fractal FBm with 5 octaves from code:
+## Create node tree in code
+
+This is creating a Simplex Fractal FBm with 5 octaves from code
 
 ```
 auto fnSimplex = FastNoise::New<FastNoise::Simplex>();
@@ -11,18 +13,22 @@ fnFractal->SetOctaveCount( 5 );
 ...
 ```
 
-Here is the same Simplex Fractal FBm with 5 octaves but using serialised data from the NoiseTool:
+## Load node tree from NoiseTool
+
+Here is the same Simplex Fractal FBm with 5 octaves but using serialised data from the NoiseTool
 
 ```
 FastNoise::SmartNode<> fnGenerator = FastNoise::NewFromEncodedNodeTree( "DQAFAAAAAAAAQAgAAAAAAD8AAAAAAA==" );
 ...
 ```
 
-This is the node graph for the above from the NoiseTool
+This is the node graph for the above from the NoiseTool (right clicking a node title will give the option to `Copy Encoded Node Tree`)
 
-![](https://user-images.githubusercontent.com/1349548/90897006-72f16180-e3bc-11ea-8cc3-a68daed7b6c1.png)
+![image](https://user-images.githubusercontent.com/1349548/131189713-908468b0-ceb2-40de-968e-6ee58068dfb7.png)
 
-After setup of a FastNoise node from the previous step here is an example of using it to generate a 16x16x16 volume of noise:
+## Generate Noise!
+
+After setup of a FastNoise2 node from the previous steps here is an example of using it to generate a 16x16x16 volume of noise
 
 ```
 ...
@@ -44,3 +50,7 @@ for (int z = 0; z < 16; z++)
     }
 }
 ```
+
+Make sure you call the `Gen` function on the root node in your node tree.
+
+For example if you have a fractal node with a simplex source node (as in the above code) you want to call the `Gen` function on the fractal node. Calling it on the simplex node would result simplex noise output with no fractal.
