@@ -108,6 +108,8 @@ You should now be able to include FastNoise2 into your Visual Studio project usi
 
 When building it should link with the FastNoise .lib then copy the .dll file to the output directory and your program should run!
 
+[Getting started using FastNoise2](https://github.com/Auburn/FastNoise2/wiki/Getting-started-using-FastNoise2)
+
 ### Demo
 
 Here are the demo Visual Studio 2019 project files used to create the above guide, look at the setup here if you are struggling with the above steps
