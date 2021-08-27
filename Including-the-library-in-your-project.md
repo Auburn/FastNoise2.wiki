@@ -50,6 +50,8 @@ Suggest using, https://github.com/caseymcc/UE4CMake
 # Visual Studio
 You will need the compiled binaries to follow these steps, they can be downloaded from the [Releases](https://github.com/Auburn/FastNoise2/releases/latest) or [compiled using CMake](https://github.com/Auburn/FastNoise2/wiki/Compiling-FastNoise)
 
+These steps use the shared (dll) FastNoise2 binaries, if you are compiling using CMake use `-D BUILD_SHARED_LIBS=ON` to build as a dll
+
 In this guide the FastNoise2 folder from the latest release has been placed next to project file (`.vcxproj`), you can do the same or adjust the file paths in the guide accordingly
 
 ## Project Config
