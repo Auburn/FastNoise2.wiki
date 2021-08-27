@@ -1,5 +1,0 @@
-blah
-
-# Windows
-## Visual Studio
-
