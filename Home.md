@@ -18,6 +18,6 @@ Uses FastSIMD to compile classes with multiple SIMD types
 Check the [releases](https://github.com/Auburns/FastNoise2/releases) for early versions of the Noise Tool
 
 # Documentation
-* [Compiling](https://github.com/Auburn/FastNoise2/wiki/Compiling-FastNoise)
-* [Including Lib](https://github.com/Auburn/FastNoise2/wiki/Including-the-library-in-your-project)
-* [Getting Started](https://github.com/Auburn/FastNoise2/wiki/Getting-Started)
+* [Compiling](https://github.com/Auburn/FastNoise2/wiki/1:-Compiling-FastNoise2)
+* [Including Lib](https://github.com/Auburn/FastNoise2/wiki/2:-Including-the-library-in-your-project)
+* [Getting Started](https://github.com/Auburn/FastNoise2/wiki/3:-Getting-started-using-FastNoise2)
