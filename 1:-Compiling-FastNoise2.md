@@ -63,7 +63,7 @@ This will build all the configured project files into binaries (exe/dll)
 
 ## Include/Linking to project
 
-[Wiki Guide](https://github.com/Auburn/FastNoise2/wiki/Including-the-library-in-your-project)
+[Wiki Guide](https://github.com/Auburn/FastNoise2/wiki/2:-Including-the-library-in-your-project)
 
 
 
