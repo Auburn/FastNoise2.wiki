@@ -27,7 +27,7 @@ brew install cmake
 
 Open a terminal/CMD in the root of the FastNoise2 source (where the "LICENSE" file is located)
 
-Run this command to create project files for FastNoise2 in the ./build directory
+Run this command to create project files for FastNoise2
 ```
 cmake -S . -B build
 ```
@@ -38,8 +38,6 @@ cmake -S . -B build -D FASTNOISE2_NOISETOOL=OFF -D FASTNOISE2_TESTS=OFF -D BUILD
 ```
 
 `-D BUILD_SHARED_LIBS=ON` Will setup FastNoise2 to build as a shared library (dll) instead of static
-
-# Building FastNoise2
 
 After CMake finishes creating the project files
 
