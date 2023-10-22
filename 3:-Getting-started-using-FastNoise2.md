@@ -15,7 +15,7 @@ fnFractal->SetOctaveCount( 5 );
 
 ## Load node tree from NoiseTool
 
-Here is the same Simplex Fractal FBm with 5 octaves but using serialised data from the NoiseTool
+Here is the same Simplex Fractal FBm with 5 octaves but using serialised data from the [NoiseTool](https://github.com/Auburn/FastNoise2/releases/latest)
 
 ```
 FastNoise::SmartNode<> fnGenerator = FastNoise::NewFromEncodedNodeTree( "DQAFAAAAAAAAQAgAAAAAAD8AAAAAAA==" );
