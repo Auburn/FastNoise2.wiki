@@ -3,10 +3,10 @@
   * [Including the library in your project](./Including-the-library-in-your-project)
   * [Getting started using FastNoise2](./Getting-started-using-FastNoise2)
   * Nodes
-    * [Basic Generators](./Nodes%23-Basic Generators)
+    * [Basic Generators](./Nodes%23-Basic-Generators)
     * [Blends](./Nodes%23-Blends)
-    * [Coherent Noise](./Nodes%23-Coherent Noise)
-    * [Domain Warp](./Nodes%23-Domain Warp)
+    * [Coherent Noise](./Nodes%23-Coherent-Noise)
+    * [Domain Warp](./Nodes%23-Domain-Warp)
     * [Fractal](./Nodes%23-Fractal)
     * [Modifiers](./Nodes%23-Modifiers)
   * [FAQ](./FAQ)
