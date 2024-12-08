@@ -10,17 +10,10 @@ Effectively `1.0 / frequency`
 Minimum bound of output range
 ### Output Max `= 1.0f`
 Maximum bound of output range
-## Open Simplex 2
-Smooth gradient noise from an N dimensional simplex grid, alternate implementation
-Developed by K.jpg in 2019
-
-[[images/Open Simplex 2.png]]
-### Feature Scale `= 100.0f`
-Effectively `1.0 / frequency`
-### Output Min `= -1.0f`
-Minimum bound of output range
-### Output Max `= 1.0f`
-Maximum bound of output range
+### Type `= Standard`
+Noise character style
+* Standard (Default)
+* Smooth
 ## Perlin
 Smooth gradient noise from N dimensional grid
 Developed by Ken Perlin in 1983
@@ -47,14 +40,13 @@ Returns value of Nth closest cell
 Value is generated using white noise
 
 [[images/Cellular Value.png]]
-### Minkowski P - Hybrid Lookup
-Default: 1.5
+### Minkowski P - Hybrid Lookup '= 1.5f`
 Only affects Minkowski distance function
 1 = Manhattan
 2 = Euclidean
-### Jitter Modifier - Hybrid Lookup
-Default: 1.0
+### Jitter Modifier - Hybrid Lookup '= 1.0f`
 Above 1.0 will cause grid artifacts
+0.0 will output a uniform grid
 ### Feature Scale `= 100.0f`
 Effectively `1.0 / frequency`
 ### Output Min `= -1.0f`
@@ -78,14 +70,13 @@ Distance of Index0 and Index1 are combined according to return type
 Returned value is always positive except when using Index0Sub1 and Index0 > Index1
 
 [[images/Cellular Distance.png]]
-### Minkowski P - Hybrid Lookup
-Default: 1.5
+### Minkowski P - Hybrid Lookup '= 1.5f`
 Only affects Minkowski distance function
 1 = Manhattan
 2 = Euclidean
-### Jitter Modifier - Hybrid Lookup
-Default: 1.0
+### Jitter Modifier - Hybrid Lookup '= 1.0f`
 Above 1.0 will cause grid artifacts
+0.0 will output a uniform grid
 ### Feature Scale `= 100.0f`
 Effectively `1.0 / frequency`
 ### Output Min `= -1.0f`
@@ -116,17 +107,15 @@ How to combine Index 0 & Index 1
 Returns value of closest cell
 Value is generated at the cell center using the lookup source
 
-[[images/Cellular Lookup.png]]
 ### Lookup - Node Lookup
 Used to generate cell values
-### Minkowski P - Hybrid Lookup
-Default: 1.5
+### Minkowski P - Hybrid Lookup '= 1.5f`
 Only affects Minkowski distance function
 1 = Manhattan
 2 = Euclidean
-### Jitter Modifier - Hybrid Lookup
-Default: 1.0
+### Jitter Modifier - Hybrid Lookup '= 1.0f`
 Above 1.0 will cause grid artifacts
+0.0 will output a uniform grid
 ### Feature Scale `= 100.0f`
 Effectively `1.0 / frequency`
 ### Distance Function `= Euclidean Squared`
@@ -138,14 +127,3 @@ Hybrid is EuclideanSquared + Manhattan
 * Hybrid
 * Max Axis
 * Minkowski
-## Open Simplex 2S
-Smoother gradient noise from an N dimensional simplex grid
-Developed by K.jpg in 2017
-
-[[images/Open Simplex 2S.png]]
-### Feature Scale `= 100.0f`
-Effectively `1.0 / frequency`
-### Output Min `= -1.0f`
-Minimum bound of output range
-### Output Max `= 1.0f`
-Maximum bound of output range

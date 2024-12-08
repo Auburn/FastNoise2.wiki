@@ -1,59 +1,17 @@
 # Blends
-## Add
-
-
-[[images/Add.png]]
-### LHS - Node Lookup
-
-### RHS - Hybrid Lookup
-Default: 0.0
-
-## Subtract
-
-
-[[images/Subtract.png]]
-### LHS - Hybrid Lookup
-Default: 0.0
-
-### RHS - Hybrid Lookup
-Default: 0.0
-
-## Multiply
-
-
-[[images/Multiply.png]]
-### LHS - Node Lookup
-
-### RHS - Hybrid Lookup
-Default: 0.0
-
-## Divide
-
-
-[[images/Divide.png]]
-### LHS - Hybrid Lookup
-Default: 0.0
-
-### RHS - Hybrid Lookup
-Default: 0.0
-
 ## Min
 
 
-[[images/Min.png]]
 ### LHS - Node Lookup
 
-### RHS - Hybrid Lookup
-Default: 0.0
+### RHS - Hybrid Lookup '= 0.0f`
 
 ## Max
 
 
-[[images/Max.png]]
 ### LHS - Node Lookup
 
-### RHS - Hybrid Lookup
-Default: 0.0
+### RHS - Hybrid Lookup '= 0.0f`
 
 ## Min Smooth
 Quadratic Smooth Minimum
@@ -61,14 +19,11 @@ Smoothes the transition between the 2 inputs
 For explanation see:
 https://iquilezles.org/articles/smin/
 
-[[images/Min Smooth.png]]
 ### LHS - Node Lookup
 
-### RHS - Hybrid Lookup
-Default: 0.0
+### RHS - Hybrid Lookup '= 0.0f`
 
-### Smoothness - Hybrid Lookup
-Default: 0.1
+### Smoothness - Hybrid Lookup '= 0.1f`
 
 ## Max Smooth
 Quadratic Smooth Maximum
@@ -76,29 +31,22 @@ Smoothes the transition between the 2 inputs
 For explanation see:
 https://iquilezles.org/articles/smin/
 
-[[images/Max Smooth.png]]
 ### LHS - Node Lookup
 
-### RHS - Hybrid Lookup
-Default: 0.0
+### RHS - Hybrid Lookup '= 0.0f`
 
-### Smoothness - Hybrid Lookup
-Default: 0.1
+### Smoothness - Hybrid Lookup '= 0.1f`
 
 ## Pow Float
 Equivalent to std::powf( value, pow )
 
-[[images/Pow Float.png]]
-### Value - Hybrid Lookup
-Default: 2.0
+### Value - Hybrid Lookup '= 2.0f`
 
-### Pow - Hybrid Lookup
-Default: 2.0
+### Pow - Hybrid Lookup '= 2.0f`
 
 ## Pow Int
 Faster than PowFloat node but only for int powers
 
-[[images/Pow Int.png]]
 ### Value - Node Lookup
 
 ### Pow `= 2`
@@ -108,19 +56,15 @@ Output fades between inputs A and B
 Fade Min = 100% A
 Fade Max = 100% B
 
-[[images/Fade.png]]
 ### A - Node Lookup
 From
 ### B - Node Lookup
 To
-### Fade - Hybrid Lookup
-Default: 0.0
+### Fade - Hybrid Lookup '= 0.0f`
 
-### Fade Min - Hybrid Lookup
-Default: -1.0
+### Fade Min - Hybrid Lookup '= -1.0f`
 
-### Fade Max - Hybrid Lookup
-Default: 1.0
+### Fade Max - Hybrid Lookup '= 1.0f`
 
 ### Interpolation `= Linear`
 Easing function

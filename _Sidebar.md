@@ -6,9 +6,11 @@
     * [Basic Generators](./Nodes%23-Basic-Generators)
     * [Blends](./Nodes%23-Blends)
     * [Coherent Noise](./Nodes%23-Coherent-Noise)
+    * [Domain Modifiers](./Nodes%23-Domain-Modifiers)
     * [Domain Warp](./Nodes%23-Domain-Warp)
     * [Fractal](./Nodes%23-Fractal)
     * [Modifiers](./Nodes%23-Modifiers)
+    * [Operators](./Nodes%23-Operators)
   * [FAQ](./FAQ)
 
 

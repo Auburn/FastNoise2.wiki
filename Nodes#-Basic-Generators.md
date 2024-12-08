@@ -2,7 +2,6 @@
 ## Constant
 
 
-[[images/Constant.png]]
 ### Value `= 1.0f`
 Constant output
 ## White
@@ -38,7 +37,14 @@ Takes the input position and does the following per dimension
 (input + offset) * multiplier
 The output is the sum of all results
 
-[[images/Position Output.png]]
+### Offset - Hybrid Lookup '= 0.0f`
+Read node description
+### Offset - Hybrid Lookup '= 0.0f`
+Read node description
+### Offset - Hybrid Lookup '= 0.0f`
+Read node description
+### Offset - Hybrid Lookup '= 0.0f`
+Read node description
 ### X Multiplier `= 0.0f`
 Read node description
 ### Y Multiplier `= 0.0f`
@@ -47,32 +53,19 @@ Read node description
 Read node description
 ### W Multiplier `= 0.0f`
 Read node description
-### X Offset `= 0.0f`
-Read node description
-### Y Offset `= 0.0f`
-Read node description
-### Z Offset `= 0.0f`
-Read node description
-### W Offset `= 0.0f`
-Read node description
 ## Distance To Point
 Outputs distance between point and input position
 
 [[images/Distance To Point.png]]
-### Point - Hybrid Lookup
-Default: 0.0
+### Point - Hybrid Lookup '= 0.0f`
 Point in current domain space
-### Point - Hybrid Lookup
-Default: 0.0
+### Point - Hybrid Lookup '= 0.0f`
 Point in current domain space
-### Point - Hybrid Lookup
-Default: 0.0
+### Point - Hybrid Lookup '= 0.0f`
 Point in current domain space
-### Point - Hybrid Lookup
-Default: 0.0
+### Point - Hybrid Lookup '= 0.0f`
 Point in current domain space
-### Minkowski P - Hybrid Lookup
-Default: 1.5
+### Minkowski P - Hybrid Lookup '= 1.5f`
 Only affects Minkowski distance function
 1 = Manhattan
 2 = Euclidean

@@ -2,14 +2,11 @@
 ## Fractal FBm
 
 
-[[images/Fractal FBm.png]]
 ### Source - Node Lookup
 
-### Gain - Hybrid Lookup
-Default: 0.5
+### Gain - Hybrid Lookup '= 0.5f`
 
-### Weighted Strength - Hybrid Lookup
-Default: 0.0
+### Weighted Strength - Hybrid Lookup '= 0.0f`
 
 ### Octaves `= 3`
 
@@ -18,17 +15,13 @@ Default: 0.0
 ## Fractal Ping Pong
 
 
-[[images/Fractal Ping Pong.png]]
 ### Source - Node Lookup
 
-### Gain - Hybrid Lookup
-Default: 0.5
+### Gain - Hybrid Lookup '= 0.5f`
 
-### Weighted Strength - Hybrid Lookup
-Default: 0.0
+### Weighted Strength - Hybrid Lookup '= 0.0f`
 
-### Ping Pong Strength - Hybrid Lookup
-Default: 2.0
+### Ping Pong Strength - Hybrid Lookup '= 2.0f`
 
 ### Octaves `= 3`
 
@@ -37,14 +30,11 @@ Default: 2.0
 ## Fractal Ridged
 
 
-[[images/Fractal Ridged.png]]
 ### Source - Node Lookup
 
-### Gain - Hybrid Lookup
-Default: 0.5
+### Gain - Hybrid Lookup '= 0.5f`
 
-### Weighted Strength - Hybrid Lookup
-Default: 0.0
+### Weighted Strength - Hybrid Lookup '= 0.0f`
 
 ### Octaves `= 3`
 
