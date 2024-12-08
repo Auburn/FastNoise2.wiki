@@ -33,17 +33,17 @@ Minimum bound of output range
 ### Output Max `= 1.0f`
 Maximum bound of output range
 ## Position Output
-Takes the input position and does the following per dimension
-(input + offset) * multiplier
+Takes the input position and does the following per dimension<br/>
+`(input + offset) * multiplier`<br/>
 The output is the sum of all results
 
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 Read node description
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 Read node description
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 Read node description
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 Read node description
 ### X Multiplier `= 0.0f`
 Read node description
@@ -57,19 +57,19 @@ Read node description
 Outputs distance between point and input position
 
 [[images/Distance To Point.png]]
-### Point - Hybrid Lookup '= 0.0f`
+### Point `= 0.0f` _- Hybrid Lookup_
 Point in current domain space
-### Point - Hybrid Lookup '= 0.0f`
+### Point `= 0.0f` _- Hybrid Lookup_
 Point in current domain space
-### Point - Hybrid Lookup '= 0.0f`
+### Point `= 0.0f` _- Hybrid Lookup_
 Point in current domain space
-### Point - Hybrid Lookup '= 0.0f`
+### Point `= 0.0f` _- Hybrid Lookup_
 Point in current domain space
-### Minkowski P - Hybrid Lookup '= 1.5f`
-Only affects Minkowski distance function
-1 = Manhattan
+### Minkowski P `= 1.5f` _- Hybrid Lookup_
+Only affects Minkowski distance function<br/>
+1 = Manhattan<br/>
 2 = Euclidean
-### Distance Function `= Euclidean`
+### Distance Function `= Euclidean` _- Enum_
 
 * Euclidean (Default)
 * Euclidean Squared

@@ -2,27 +2,27 @@
 ## Domain Scale
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
 ### Scaling `= 1.0f`
 
 ## Domain Offset
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 
-### Offset - Hybrid Lookup '= 0.0f`
+### Offset `= 0.0f` _- Hybrid Lookup_
 
 ## Domain Rotate
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
 ### Yaw `= 0.0f`
 
@@ -33,7 +33,7 @@
 ## Domain Axis Scale
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
 ### X Scaling `= 1.0f`
 
@@ -46,16 +46,16 @@
 ## Add Dimension
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
-### New Dimension Position - Hybrid Lookup '= 0.0f`
+### New Dimension Position `= 0.0f` _- Hybrid Lookup_
 
 ## Remove Dimension
 
 
-### Source - Node Lookup
+### Source _- Node Lookup_
 
-### Remove Dimension `= Y`
+### Remove Dimension `= Y` _- Enum_
 
 * X
 * Y (Default)

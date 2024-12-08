@@ -2,71 +2,71 @@
 ## Min
 
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Max
 
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Min Smooth
-Quadratic Smooth Minimum
-Smoothes the transition between the 2 inputs
-For explanation see:
+Quadratic Smooth Minimum<br/>
+Smoothes the transition between the 2 inputs<br/>
+For explanation see:<br/>
 https://iquilezles.org/articles/smin/
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
-### Smoothness - Hybrid Lookup '= 0.1f`
+### Smoothness `= 0.1f` _- Hybrid Lookup_
 
 ## Max Smooth
-Quadratic Smooth Maximum
-Smoothes the transition between the 2 inputs
-For explanation see:
+Quadratic Smooth Maximum<br/>
+Smoothes the transition between the 2 inputs<br/>
+For explanation see:<br/>
 https://iquilezles.org/articles/smin/
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
-### Smoothness - Hybrid Lookup '= 0.1f`
+### Smoothness `= 0.1f` _- Hybrid Lookup_
 
 ## Pow Float
 Equivalent to std::powf( value, pow )
 
-### Value - Hybrid Lookup '= 2.0f`
+### Value `= 2.0f` _- Hybrid Lookup_
 
-### Pow - Hybrid Lookup '= 2.0f`
+### Pow `= 2.0f` _- Hybrid Lookup_
 
 ## Pow Int
 Faster than PowFloat node but only for int powers
 
-### Value - Node Lookup
+### Value _- Node Lookup_
 
 ### Pow `= 2`
 
 ## Fade
-Output fades between inputs A and B
-Fade Min = 100% A
+Output fades between inputs A and B<br/>
+Fade Min = 100% A<br/>
 Fade Max = 100% B
 
-### A - Node Lookup
+### A _- Node Lookup_
 From
-### B - Node Lookup
+### B _- Node Lookup_
 To
-### Fade - Hybrid Lookup '= 0.0f`
+### Fade `= 0.0f` _- Hybrid Lookup_
 
-### Fade Min - Hybrid Lookup '= -1.0f`
+### Fade Min `= -1.0f` _- Hybrid Lookup_
 
-### Fade Max - Hybrid Lookup '= 1.0f`
+### Fade Max `= 1.0f` _- Hybrid Lookup_
 
-### Interpolation `= Linear`
+### Interpolation `= Linear` _- Enum_
 Easing function
 * Linear (Default)
 * Hermite

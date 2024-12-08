@@ -2,35 +2,35 @@
 ## Add
 
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Subtract
 
 
-### LHS - Hybrid Lookup '= 0.0f`
+### LHS `= 0.0f` _- Hybrid Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Multiply
 
 
-### LHS - Node Lookup
+### LHS _- Node Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Divide
 
 
-### LHS - Hybrid Lookup '= 0.0f`
+### LHS `= 0.0f` _- Hybrid Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
 ## Modulus
 
 
-### LHS - Hybrid Lookup '= 0.0f`
+### LHS `= 0.0f` _- Hybrid Lookup_
 
-### RHS - Hybrid Lookup '= 0.0f`
+### RHS `= 0.0f` _- Hybrid Lookup_
 
