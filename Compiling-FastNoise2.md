@@ -39,6 +39,8 @@ cmake -S . -B build -D FASTNOISE2_TOOLS=ON -D FASTNOISE2_TESTS=OFF -D FASTNOISE2
 
 `-D BUILD_SHARED_LIBS=ON` Will setup FastNoise2 to build as a shared library (dll) instead of static
 
+`-D FASTNOISE2_TOOLS=ON` Will build the node editor application
+
 After CMake finishes creating the project files
 
 ## Windows
