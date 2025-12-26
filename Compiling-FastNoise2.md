@@ -34,7 +34,7 @@ cmake -S . -B build
 
 You can configure what parts of FastNoise2 are included in the project files using `-D`
 ```
-cmake -S . -B build -D FASTNOISE2_NOISETOOL=OFF -D FASTNOISE2_TESTS=OFF -D BUILD_SHARED_LIBS=ON
+cmake -S . -B build -D FASTNOISE2_TOOLS=ON -D FASTNOISE2_TESTS=OFF -D FASTNOISE2_UTILITY=OFF -D BUILD_SHARED_LIBS=ON
 ```
 
 `-D BUILD_SHARED_LIBS=ON` Will setup FastNoise2 to build as a shared library (dll) instead of static
