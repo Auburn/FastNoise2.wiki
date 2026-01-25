@@ -36,7 +36,7 @@ After setup of a FastNoise2 node from the previous steps here is an example of u
 std::vector<float> noiseOutput(16 * 16 * 16);
 
 // Generate a 16 x 16 x 16 area of noise
-fnGenerator->GenUniformGrid3D(noiseOutput.data(), 0, 0, 0, 16, 16, 16, 0.2f, 1337);
+fnGenerator->GenUniformGrid3D(noiseOutput.data(), 0, 0, 0, 16, 16, 16, 1, 1, 1, 1337);
 int index = 0;
 
 for (int z = 0; z < 16; z++)
