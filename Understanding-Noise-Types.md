@@ -2,41 +2,13 @@
 
 This guide explains the different noise algorithms available in FastNoise2, how they differ, and when to use each one.
 
-## White Noise
-
-White noise produces completely random values with no spatial correlation - neighbouring points have unrelated values. It looks like TV static. While not useful for natural-looking patterns on its own, it serves as a building block and is extremely fast to generate.
-
-```cpp
-auto white = FastNoise::New<FastNoise::White>();
-```
-
 ## Coherent Noise
 
 Coherent noise is the foundation of procedural generation. Unlike white noise, coherent noise has **spatial continuity** - nearby points have similar values, creating smooth, natural-looking patterns. All coherent noise types produce values between -1 and 1 by default (configurable via Output Min/Max).
 
-### Perlin Noise
-
-The classic gradient noise algorithm, developed by Ken Perlin in 1983. Perlin noise works on a regular (square/cubic) grid:
-
-1. Random gradient vectors are assigned to each grid corner
-2. For any point, the dot product of the distance to each surrounding corner with that corner's gradient is calculated
-3. These values are blended using a smooth quintic interpolation curve
-
-**Characteristics:**
-- Can show subtle grid-aligned artifacts at 45 and 90 degree angles
-- Uses quintic interpolation (6t^5 - 15t^4 + 10t^3) for smooth transitions
-- Samples 4 corners in 2D, 8 in 3D, 16 in 4D
-- Generally faster than Simplex
-
-**Best for:** General-purpose noise where slight directional bias is acceptable. Good default choice for terrain, textures, and effects.
-
-```cpp
-auto perlin = FastNoise::New<FastNoise::Perlin>();
-```
-
 ### Simplex Noise
 
-Developed by Ken Perlin in 2001 as an improvement over his original algorithm. Instead of a square/cubic grid, Simplex uses a **simplex grid** (triangles in 2D, tetrahedra in 3D):
+This should be your defacto go-to noise type, it has a high quality output while being fast to generation. Instead of a square/cubic grid, Simplex uses a **simplex grid** (triangles in 2D, tetrahedra in 3D):
 
 1. Input coordinates are skewed onto the simplex grid
 2. The enclosing simplex is identified (3 vertices in 2D, 4 in 3D)
@@ -49,7 +21,7 @@ Developed by Ken Perlin in 2001 as an improvement over his original algorithm. I
 - Smoother visual appearance
 - Scales better to higher dimensions
 
-**Best for:** When visual isotropy matters, or when you need noise in 3D+ dimensions. Excellent general-purpose choice.
+**Best for:** Excellent general-purpose noise, good default choice for terrain, textures, and effects.
 
 ```cpp
 auto simplex = FastNoise::New<FastNoise::Simplex>();
@@ -72,6 +44,26 @@ An enhanced variant of simplex noise developed by K.jpg. SuperSimplex samples mo
 
 ```cpp
 auto superSimplex = FastNoise::New<FastNoise::SuperSimplex>();
+```
+
+### Perlin Noise
+
+The classic gradient noise algorithm, developed by Ken Perlin in 1983. Perlin noise works on a regular (square/cubic) grid:
+
+1. Random gradient vectors are assigned to each grid corner
+2. For any point, the dot product of the distance to each surrounding corner with that corner's gradient is calculated
+3. These values are blended using a smooth quintic interpolation curve
+
+**Characteristics:**
+- Can show subtle grid-aligned artifacts at 45 and 90 degree angles
+- Uses quintic interpolation (6t^5 - 15t^4 + 10t^3) for smooth transitions
+- Samples 4 corners in 2D, 8 in 3D, 16 in 4D
+- Faster than Simplex in 2D generation
+
+**Best for:** General-purpose noise where slight directional bias is acceptable.
+
+```cpp
+auto perlin = FastNoise::New<FastNoise::Perlin>();
 ```
 
 ### Value Noise
@@ -101,7 +93,7 @@ auto value = FastNoise::New<FastNoise::Value>();
 | SuperSimplex | Slower | Excellent | Very High | Negligible |
 | Value | Fastest | Lower | Low | More visible |
 
-For most applications, **Simplex** is the recommended default. Use **Perlin** if you want a classic look or need maximum speed. Use **SuperSimplex** when smoothness matters most. Use **Value** for quick-and-dirty variation.
+For most applications, **Simplex** is the recommended default. Use **Perlin** if you want it's different output characteristics. Use **SuperSimplex** when smoothness matters most. Use **Value** for quick-and-dirty variation.
 
 ## Cellular (Voronoi) Noise
 
@@ -114,7 +106,7 @@ Cellular noise (also known as Worley noise or Voronoi noise) produces patterns b
 Cellular noise offers several configurable parameters:
 
 - **Distance Function** - How distance is measured (Euclidean, Manhattan, Hybrid, etc.). See the [DistanceFunction docs](./Nodes%23-Coherent-Noise) for visual examples.
-- **Grid Jitter** - How much cell centres are displaced from their grid positions (0 = uniform grid, 1 = maximum natural displacement)
+- **Grid Jitter** - How much cell centres are displaced from their grid positions (0 = uniform grid, 1 = maximum natural displacement before grid artifacting)
 - **Size Jitter** - Random variation in effective cell sizes
 
 ### CellularValue
@@ -155,6 +147,14 @@ lookup->SetLookup( simplex );
 ```
 
 **Best for:** Cells with procedurally varying properties, complex biome-like patterns.
+
+## White Noise
+
+White noise produces completely random values with no spatial correlation - neighbouring points have unrelated values. It looks like TV static. While not useful for natural-looking patterns on its own, it can be used for dithering and is extremely fast to generate.
+
+```cpp
+auto white = FastNoise::New<FastNoise::White>();
+```
 
 ## Fractals
 
@@ -223,7 +223,7 @@ Domain warping can be fractalized for more complex distortion:
 - **DomainWarpFractalProgressive** - Each octave warps the output of the previous octave, creating progressively twisted patterns
 - **DomainWarpFractalIndependent** - Each octave warps the original position independently, and the total warp is accumulated
 
-**Best for:** Flowing rock patterns, stylised clouds, organic distortion, fantasy terrain.
+**Best for:** Flowing patterns, organic distortion, fantasy terrain.
 
 ## Basic Generators
 
@@ -237,15 +237,4 @@ These are simple utility generators:
 
 ## Practical Guide: Which Noise Should I Use?
 
-| Use Case | Recommended Setup |
-|----------|-------------------|
-| Terrain heightmap | Simplex + FractalFBm (5 octaves) |
-| Mountain terrain | Simplex + FractalRidged |
-| Smooth clouds | SuperSimplex + FractalFBm (3-4 octaves) |
-| Cave systems | Simplex 3D + FractalFBm, threshold at 0 |
-| Biome map | CellularValue with low frequency |
-| Cell/bubble pattern | CellularDistance (Index0) |
-| Vein/crack pattern | CellularDistance (Index0Sub1) |
-| Flowing/organic terrain | Any noise + FractalFBm + DomainWarpGradient |
-| Tileable texture | Any setup, use GenTileable2D |
-| Quick variation/parameter | Value noise (fastest) |
+Explore the Node Editor and try out the different nodes, it's the best way to get a feel for how all the node types and parameters can affect your final output. There are a couple demo node trees you can import in the Node Editor menus to see some examples of node trees for terrain generation.
