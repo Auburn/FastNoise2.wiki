@@ -19,6 +19,19 @@ fractal->SetOctaveCount( 5 );
 // Generate a 256x256 grid of noise
 std::vector<float> noise( 256 * 256 );
 fractal->GenUniformGrid2D( noise.data(), 0, 0, 256, 256, 1, 1, 1337 );
+
+for (int z = 0; z < 16; z++)
+{
+    for (int y = 0; y < 16; y++)
+    {
+        for (int x = 0; x < 16; x++)
+        {
+            // Process the voxel noise however you need for your use case
+            // Create a terrain mesh using marching cubes, etc.
+            ProcessVoxelData(x, y, z, noiseOutput[index++]);			
+        }
+    }
+}
 ```
 
 Or load a string encoded node tree created in the Node Editor:
