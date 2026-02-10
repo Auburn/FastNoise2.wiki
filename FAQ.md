@@ -10,9 +10,9 @@ If you are linking to the **static library** version of FastNoise2, you need to 
 
 In CMake this is handled automatically by `target_link_libraries`. If you're linking manually in Visual Studio, add `FASTNOISE_STATIC_LIB` to your project's preprocessor definitions (Project Properties > C/C++ > Preprocessor > Preprocessor Definitions).
 
-## My noise looks different on different machines
+## My noise outputs vary slightly on different machines
 
-FastNoise2 uses SIMD instructions that are automatically selected at runtime based on your CPU's capabilities. Different SIMD levels (SSE2, AVX2, AVX512, etc.) can produce slightly different floating point results due to differences in instruction ordering and precision.
+FastNoise2 uses SIMD instructions that are automatically selected at runtime based on your CPU's capabilities. Different SIMD levels (SSE2, AVX2, AVX512, etc.) can produce slightly different floating point results due to differences in instruction ordering and precision. This output difference is within floating point rounding error.
 
 If you need **exact reproducibility** across different machines:
 
