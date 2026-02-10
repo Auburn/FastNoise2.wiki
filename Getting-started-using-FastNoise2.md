@@ -51,6 +51,8 @@ warp->SetSource( fractal );
 warp->SetWarpAmplitude( 50.0f );
 ```
 
+Make sure all sources are set for a node before generating any noise, failure to do so will cause a nullptr access crash. This is only an issue when creating node trees in code, the Node Editor cannot export an invalid node tree
+
 Always call the generation function on the **root** (outermost) node of your tree. In the example above, that's `warp`, not `simplex`.
 
 ## Generating Noise
