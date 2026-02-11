@@ -16,19 +16,20 @@ auto fractal = FastNoise::New<FastNoise::FractalFBm>();
 fractal->SetSource( simplex );
 fractal->SetOctaveCount( 5 );
 
-// Generate a 256x256 grid of noise
-std::vector<float> noise( 256 * 256 );
-fractal->GenUniformGrid2D( noise.data(), 0, 0, 256, 256, 1, 1, 1337 );
+// Generate a 16x16x16 grid of 3D noise
+std::vector<float> noise( 16 * 16 * 16 );
+fractal->GenUniformGrid3D( noise.data(), 0, 0, 0, 16, 16, 16, 1, 1, 1337 );
 
-for (int z = 0; z < 16; z++)
+int index = 0;
+for( int z = 0; z < 16; z++ )
 {
-    for (int y = 0; y < 16; y++)
+    for( int y = 0; y < 16; y++ )
     {
-        for (int x = 0; x < 16; x++)
+        for( int x = 0; x < 16; x++ )
         {
             // Process the voxel noise however you need for your use case
             // Create a terrain mesh using marching cubes, etc.
-            ProcessVoxelData(x, y, z, noiseOutput[index++]);			
+            ProcessVoxelData( x, y, z, noiseOutput[index++] );			
         }
     }
 }
