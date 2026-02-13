@@ -49,27 +49,7 @@ cmake -S . -B build -D FASTNOISE2_TOOLS=ON -D FASTNOISE2_TESTS=OFF
 | `FASTNOISE2_STRICT_FP` | OFF | Enable strict floating point for cross-machine reproducibility |
 | `BUILD_SHARED_LIBS` | OFF | Build as a shared library (DLL) instead of static |
 
-## Using CMake Presets
-
-FastNoise2 includes a `CMakePresets.json` for common configurations. To list available presets:
-
-```
-cmake --list-presets
-```
-
-Then configure with a preset:
-
-```
-cmake --preset <preset-name>
-```
-
-# Building
-
-## Windows - Visual Studio
-
-After running CMake, open the `.sln` solution file in the `./build` directory with Visual Studio and compile.
-
-### Windows - ClangCL (Recommended)
+## Windows
 
 On Windows, using **ClangCL** instead of MSVC is strongly recommended:
 
@@ -83,8 +63,7 @@ To use ClangCL, install the "C++ Clang Compiler for Windows" component in the Vi
 ```
 cmake -S . -B build -T ClangCL
 ```
-
-## Command Line Build (all platforms)
+# Building
 
 Using the same terminal as above:
 
@@ -93,15 +72,6 @@ cmake --build build --config Release
 ```
 
 Replace `Release` with `Debug` for a debug build.
-
-# Emscripten (WASM)
-
-FastNoise2 supports compilation to WebAssembly via Emscripten. This is how the [web Node Editor](https://auburn.github.io/fastnoise2nodeeditor/) is built.
-
-```
-emcmake cmake -S . -B build-wasm
-cmake --build build-wasm
-```
 
 # Next Steps
 
