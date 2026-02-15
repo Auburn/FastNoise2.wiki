@@ -6,6 +6,7 @@
     * [Getting started using FastNoise2](./Getting-started-using-FastNoise2)
     * [Understanding Noise Types](./Understanding-Noise-Types)
     * [Node Graph Architecture](./Node-Graph-Architecture)
+    * [Node Editor IPC](./Node-Editor-IPC)
   * Node Reference
     * [Basic Generators](./Nodes%23-Basic-Generators)
     * [Coherent Noise](./Nodes%23-Coherent-Noise)
