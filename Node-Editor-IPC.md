@@ -38,7 +38,7 @@ Poll for new messages. Returns:
 - `1`: Selected node message received (User selected/modified a node tree in the editor)
 - `2`: Import request received (Consumed by the node graph for importing encoded node trees)
 - `0`: No new message
-- `-1`: Buffer too small (recommended buffer size: 64KB)
+- `-1`: Buffer too small
 
 ### Sending Messages
 
