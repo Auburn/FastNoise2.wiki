@@ -123,7 +123,7 @@ Node trees can be serialised to compact encoded strings and deserialised at runt
 
 ### Exporting from the Node Editor
 
-In the [Node Editor](https://auburn.github.io/fastnoise2nodeeditor/), right-click a node title and select **Copy Encoded Node Tree**. This copies the entire tree rooted at that node.
+In the [Node Editor](https://auburn.github.io/FastNoise2/), right-click a node title and select **Copy Encoded Node Tree**. This copies the entire tree rooted at that node.
 
 ### Loading in Code
 
