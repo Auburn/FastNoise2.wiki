@@ -2,7 +2,7 @@
 
 FastNoise2 is a modular, node-based noise generation library built using SIMD for maximum performance. It is written in modern C++17 and designed with ease of use and flexibilty in mind.
 
-Noise node graphs can be created in code or with the included visual [Node Editor](https://auburn.github.io/fastnoise2nodeeditor/) tool. If you just need basic coherent noise, you can generate it from a single Simplex or Perlin node in a few lines of code.
+Noise node graphs can be created in code or with the included visual [Node Editor](https://auburn.github.io/FastNoise2/) tool. If you just need basic coherent noise, you can generate it from a single Simplex or Perlin node in a few lines of code.
 
 ## Quick Start
 
