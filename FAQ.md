@@ -91,6 +91,6 @@ Custom nodes automatically work with the Node Editor, serialisation, and other l
 
 ## Where do I get the Node Editor?
 
-- **Web version (no install):** https://auburn.github.io/fastnoise2nodeeditor/
+- **Web version (no install):** https://auburn.github.io/FastNoise2/
 - **Desktop binaries:** [Latest Release](https://github.com/Auburn/FastNoise2/releases/latest)
 - **Build from source:** Enable `FASTNOISE2_TOOLS=ON` when building with CMake
